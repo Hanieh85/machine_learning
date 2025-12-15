@@ -100,32 +100,32 @@ This demonstrates that **accuracy alone is misleading**, as a model can achieve 
 ## 📈 Model Performance Comparison
 
 ### Logistic Regression
-- Accuracy: **0.760**
-- Precision: **0.273**
-- Recall: **0.629**
-- F1-score: **0.380**
-- ROC AUC: **0.775**
+- Accuracy: **0.76**
+- Precision: **0.27**
+- Recall: **0.62**
+- F1-score: **0.38**
+- ROC AUC: **0.77**
 
 ### Random Forest
-- Accuracy: **0.896**
-- Precision: **0.697**
-- Recall: **0.198**
-- F1-score: **0.308**
-- ROC AUC: **0.802**
+- Accuracy: **0.89**
+- Precision: **0.69**
+- Recall: **0.19**
+- F1-score: **0.30**
+- ROC AUC: **0.80**
 
 ### Support Vector Classifier (SVC)
-- Accuracy: **0.884**
-- Precision: **0.567**
-- Recall: **0.027**
-- F1-score: **0.051**
-- ROC AUC: **0.717**
+- Accuracy: **0.88**
+- Precision: **0.56**
+- Recall: **0.02**
+- F1-score: **0.05**
+- ROC AUC: **0.71**
 
 ### K-Nearest Neighbors (KNN)
-- Accuracy: **0.887**
-- Precision: **0.577**
-- Recall: **0.128**
-- F1-score: **0.209**
-- ROC AUC: **0.722**
+- Accuracy: **0.88**
+- Precision: **0.57**
+- Recall: **0.12**
+- F1-score: **0.20**
+- ROC AUC: **0.72**
 
 ---
 
